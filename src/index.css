@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.h1{
+    @apply md:text-[60px] sm:text-center text-4xl lg:text-start text-center lg:leading-17.5 font-bold mb-5
+}
